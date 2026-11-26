@@ -1,7 +1,7 @@
 import React from 'react';
 import clsx from 'clsx';
 import Link from '@docusaurus/Link';
-import { Github, Linkedin, Mail, BookOpen, Instagram, Globe, FileText, FileCode } from 'lucide-react';
+import { Github, Linkedin, Mail, BookOpen, Instagram, Globe, FileText } from 'lucide-react';
 
 export function HeroSection() {
   return (
@@ -32,9 +32,6 @@ export function HeroSection() {
               </a>
               <a href="/books" className="social-link" aria-label="Book Reviews">
                 <BookOpen size={20} />
-              </a>
-              <a href="/articles" className="social-link" aria-label="Technical Articles">
-                <FileCode size={20} />
               </a>
               <a href="https://instagram.com/spnarkhede" className="social-link" target="_blank" rel="noopener noreferrer" aria-label="Instagram Profile">
                 <Instagram size={20} />

@@ -25,3 +25,6 @@ yarn-error.log*
 
 # Build artifacts
 scripts/dist/
+
+# Local QA tool output
+.playwright-mcp/

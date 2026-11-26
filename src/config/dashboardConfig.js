@@ -175,31 +175,32 @@ export const dashboardConfig = {
         label: 'Wellness',
         path: '/curious-visitor/wellness',
         description: 'Health and wellness practices'
-      },
-      {
-        id: 'culture',
-        label: 'Culture',
-        path: '/curious-visitor/culture',
-        description: 'Cultural interests and experiences'
-      },
-      {
-        id: 'sports',
-        label: 'Sports',
-        path: '/curious-visitor/sports',
-        description: 'Sports and physical activities'
-      },
-      {
-        id: 'gallery',
-        label: 'Gallery',
-        path: '/curious-visitor/gallery',
-        description: 'Photo gallery and memories'
-      },
-      {
-        id: 'adventures',
-        label: 'Adventures',
-        path: '/curious-visitor/adventures',
-        description: 'Travel and adventures'
       }
+      // Hidden until these pages are built
+      // {
+      //   id: 'culture',
+      //   label: 'Culture',
+      //   path: '/curious-visitor/culture',
+      //   description: 'Cultural interests and experiences'
+      // }
+      // {
+      //   id: 'sports',
+      //   label: 'Sports',
+      //   path: '/curious-visitor/sports',
+      //   description: 'Sports and physical activities'
+      // }
+      // {
+      //   id: 'gallery',
+      //   label: 'Gallery',
+      //   path: '/curious-visitor/gallery',
+      //   description: 'Photo gallery and memories'
+      // }
+      // {
+      //   id: 'adventures',
+      //   label: 'Adventures',
+      //   path: '/curious-visitor/adventures',
+      //   description: 'Travel and adventures'
+      // }
     ]
   },
 
@@ -215,43 +216,44 @@ export const dashboardConfig = {
         label: 'Introduction',
         path: '/growth-partner/introduction',
         description: 'Partnership and collaboration philosophy'
-      },
-      {
-        id: 'mentorship',
-        label: 'Mentorship',
-        path: '/growth-partner/mentorship',
-        description: 'Mentoring experience and approach'
-      },
-      {
-        id: 'collaboration',
-        label: 'Collaboration',
-        path: '/growth-partner/collaboration',
-        description: 'Collaborative projects and partnerships'
-      },
-      {
-        id: 'partnerships',
-        label: 'Partnerships',
-        path: '/growth-partner/partnerships',
-        description: 'Business and professional partnerships'
-      },
-      {
-        id: 'speaking',
-        label: 'Speaking',
-        path: '/growth-partner/speaking',
-        description: 'Public speaking and presentations'
-      },
-      {
-        id: 'leadership',
-        label: 'Leadership',
-        path: '/growth-partner/leadership',
-        description: 'Leadership experience and philosophy'
-      },
-      {
-        id: 'recognition',
-        label: 'Recognition',
-        path: '/growth-partner/recognition',
-        description: 'Awards and professional recognition'
       }
+      // Hidden until these pages are built
+      // {
+      //   id: 'mentorship',
+      //   label: 'Mentorship',
+      //   path: '/growth-partner/mentorship',
+      //   description: 'Mentoring experience and approach'
+      // }
+      // {
+      //   id: 'collaboration',
+      //   label: 'Collaboration',
+      //   path: '/growth-partner/collaboration',
+      //   description: 'Collaborative projects and partnerships'
+      // }
+      // {
+      //   id: 'partnerships',
+      //   label: 'Partnerships',
+      //   path: '/growth-partner/partnerships',
+      //   description: 'Business and professional partnerships'
+      // }
+      // {
+      //   id: 'speaking',
+      //   label: 'Speaking',
+      //   path: '/growth-partner/speaking',
+      //   description: 'Public speaking and presentations'
+      // }
+      // {
+      //   id: 'leadership',
+      //   label: 'Leadership',
+      //   path: '/growth-partner/leadership',
+      //   description: 'Leadership experience and philosophy'
+      // }
+      // {
+      //   id: 'recognition',
+      //   label: 'Recognition',
+      //   path: '/growth-partner/recognition',
+      //   description: 'Awards and professional recognition'
+      // }
     ]
   }
 };

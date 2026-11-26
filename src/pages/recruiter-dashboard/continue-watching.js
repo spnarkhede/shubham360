@@ -10,35 +10,6 @@ import { BookOpen, PlayCircle, ExternalLink, ArrowRight } from 'lucide-react';
 export default function RecruiterDashboardContinueWatching() {
   const contentRecommendations = [
     {
-      id: 'technical-articles',
-      title: 'Technical Articles',
-      description: 'In-depth articles on AI, DevOps, and emerging technologies',
-      type: 'articles',
-      items: [
-        {
-          title: 'The AI Revolution in 2025: Transforming Industries',
-          url: '/articles/ai-revolution-2025',
-          readTime: '8 min read',
-          category: 'AI & Technology'
-        },
-        {
-          title: 'Future of Jobs Report 2025: Skills in Demand',
-          url: '/articles/future-of-jobs-report-2025',
-          readTime: '12 min read',
-          category: 'Career Development'
-        },
-        {
-          title: 'Generative AI in Enterprise: Implementation Guide',
-          url: '/articles/generative-ai-enterprise',
-          readTime: '10 min read',
-          category: 'Enterprise Technology'
-        }
-      ],
-      icon: <BookOpen size={24} />,
-      ctaText: 'Browse All Articles',
-      ctaUrl: '/articles'
-    },
-    {
       id: 'book-reviews',
       title: 'Book Reviews & Insights',
       description: 'Curated book reviews with podcast discussions on professional development',
@@ -49,13 +20,6 @@ export default function RecruiterDashboardContinueWatching() {
           url: '/books/atomic-habits',
           readTime: 'Book Review',
           category: 'Personal Development',
-          hasAudio: true
-        },
-        {
-          title: 'The DevOps Handbook',
-          url: '/books/devops-handbook',
-          readTime: 'Book Review',
-          category: 'Technical Leadership',
           hasAudio: true
         },
         {
@@ -142,7 +106,7 @@ export default function RecruiterDashboardContinueWatching() {
         <div className={styles.continueWatchingIntro}>
           <p className={styles.introText}>
             Thank you for exploring my professional profile. Here you'll find additional content 
-            including technical articles, book reviews, blog posts, and insights that showcase 
+            including book reviews, blog posts, and insights that showcase 
             my thought leadership and continuous learning approach.
           </p>
         </div>

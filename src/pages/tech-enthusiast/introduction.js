@@ -108,11 +108,11 @@ export default function TechEnthusiastIntroduction() {
             </div>
             
             <div className={styles.ctaButtons}>
-              <Link to="/tech-enthusiast/projects" className={styles.primaryButton}>
+              <Link to="/recruiter-dashboard/projects" className={styles.primaryButton}>
                 View Projects
                 <ArrowRight size={16} />
               </Link>
-              <Link to="/tech-enthusiast/code-samples" className={styles.secondaryButton}>
+              <Link to="https://github.com/spnarkhede" className={styles.secondaryButton}>
                 Code Samples
               </Link>
             </div>

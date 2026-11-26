@@ -233,11 +233,11 @@ export default function RecruiterDashboardExperience() {
 
   const educationItems = [
     {
-      title: "Master of Science in Automotive Software Engineering",
+      title: "Master's Studies in Automotive Software Engineering",
       subtitle: "Technical University of Chemnitz",
       location: "Chemnitz, Germany",
       period: "2018 - 2020",
-      content: "Specialized in Software Engineering and Distributed Systems. Graduated with distinction (1.3 GPA).",
+      content: "Specialized in Software Engineering and Distributed Systems. 75 ECTS.",
       achievements: [
         "Master's thesis: 'Development of a Diagnostic Communication Module for Electric Vehicles'",
         "Research assistant in the Connected Mobility Systems lab",

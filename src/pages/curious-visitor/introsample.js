@@ -179,9 +179,6 @@ export default function CuriousVisitorIntroduction() {
                     Explore My Books
                     <ArrowRight size={16} />
                   </Link>
-                  <Link to="/curious-visitor/gallery" className={styles.secondaryButton}>
-                    View Gallery
-                  </Link>
                 </div>
               </div>
             </div>

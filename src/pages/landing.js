@@ -1,7 +1,22 @@
 ﻿import React from 'react';
 import Head from '@docusaurus/Head';
 import BookAppointmentButton from '@site/src/components/BookAppointmentButton';
+import { BookOpen, Sparkles, Palette, Wrench, GraduationCap, ArrowUpRight } from 'lucide-react';
+import { personalProjectLinks, personalPassionLinks, quickLinks } from '../data/landingLinks';
 import styles from './landing.module.css';
+
+const LINK_ICONS = {
+  blog: BookOpen,
+  prompts: Sparkles,
+  designer: Palette,
+  tools: Wrench,
+  learn: GraduationCap,
+};
+
+function LinkGlyph({ name, size = 18 }) {
+  const Icon = LINK_ICONS[name] || ArrowUpRight;
+  return <Icon size={size} aria-hidden="true" />;
+}
 
 // Icon components organized into separate modules for better maintainability
 import {
@@ -414,6 +429,23 @@ export default function Landing() {
                   </li>
                 ))}
               </ul>
+
+              <h2 className={styles.sectionHeadingSide}>Quick links</h2>
+              <ul className={styles.quickList}>
+                {quickLinks.map((l) => (
+                  <li key={l.name}>
+                    <a
+                      className={styles.quickLink}
+                      href={l.url}
+                      {...(l.external ? { target: '_blank', rel: 'noopener noreferrer' } : {})}
+                    >
+                      <span className={styles.quickIcon}><LinkGlyph name={l.icon} /></span>
+                      <span className={styles.quickName}>{l.name}</span>
+                      <ArrowUpRight size={14} className={styles.quickArrow} aria-hidden="true" />
+                    </a>
+                  </li>
+                ))}
+              </ul>
             </div>
           </aside>
 
@@ -647,7 +679,7 @@ export default function Landing() {
                     <p className={styles.eduInstitution}>TU Chemnitz, Germany</p>
                   </div>
                   <div>
-                    <p className={styles.eduTitle}>M.Sc. Automotive Software Engineering</p>
+                    <p className={styles.eduTitle}>Master's Studies in Automotive Software Engineering</p>
                     <p className={styles.eduDate}>Oct 2018 &mdash; Aug 2020</p>
                   </div>
                 </div>
@@ -857,6 +889,49 @@ export default function Landing() {
                   </div>
                 </div>
 
+              </div>
+            </section>
+
+            {/* PERSONAL PROJECTS */}
+            <section className={styles.section}>
+              <span className={styles.sectionDot} aria-hidden="true" />
+              <h2 className={styles.sectionTitle}>Personal projects</h2>
+              <div className={styles.projGrid}>
+                {personalProjectLinks.map((p) => (
+                  <div key={p.title} className={styles.projCard}>
+                    <span className={`${styles.projLogo} ${styles.projLogoTeal}`}><BoltIcon /></span>
+                    <div className={styles.projBody}>
+                      <h3 className={styles.projTitle}>{p.title}</h3>
+                      <div className={styles.projTags}>
+                        {p.tags.map((t) => <span key={t} className={styles.projTag}>{t}</span>)}
+                      </div>
+                      <p className={styles.projDesc}>{p.description}</p>
+                      <a className={styles.projLink} href={p.url} target="_blank" rel="noopener noreferrer">
+                        <LinkIcon /> {p.host}
+                      </a>
+                    </div>
+                  </div>
+                ))}
+              </div>
+            </section>
+
+            {/* PERSONAL PASSIONS */}
+            <section className={styles.section}>
+              <span className={styles.sectionDot} aria-hidden="true" />
+              <h2 className={styles.sectionTitle}>Personal passions</h2>
+              <div className={styles.projGrid}>
+                {personalPassionLinks.map((p) => (
+                  <div key={p.title} className={styles.projCard}>
+                    <span className={styles.projLogo}><LinkGlyph name={p.icon} size={20} /></span>
+                    <div className={styles.projBody}>
+                      <h3 className={styles.projTitle}>{p.title}</h3>
+                      <p className={styles.projDesc}>{p.description}</p>
+                      <a className={styles.projLink} href={p.url} target="_blank" rel="noopener noreferrer">
+                        <LinkIcon /> {p.host}
+                      </a>
+                    </div>
+                  </div>
+                ))}
               </div>
             </section>
 

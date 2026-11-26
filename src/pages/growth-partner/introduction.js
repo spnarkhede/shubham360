@@ -106,16 +106,6 @@ export default function GrowthPartnerIntroduction() {
                 </div>
               </div>
             </div>
-            
-            <div className={styles.ctaButtons}>
-              <Link to="/growth-partner/collaboration" className={styles.primaryButton}>
-                Explore Partnerships
-                <ArrowRight size={16} />
-              </Link>
-              <Link to="/growth-partner/services" className={styles.secondaryButton}>
-                View Services
-              </Link>
-            </div>
           </div>
         </div>
       </SectionTemplate>

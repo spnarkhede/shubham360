@@ -149,7 +149,7 @@ const config: Config = {
         searchBarPosition: 'right',
         hideSearchBarWithNoSearchContext: false,
         useAllContextsWithNoSearchContext: false,
-        searchContextByPaths: ['/blog', '/Portfolio', '/articles', '/books'],
+        searchContextByPaths: ['/blog', '/Portfolio', '/books'],
         // indexDocs:false has no effect when docs routeBasePath is '/' (it overlaps
         // with indexPages), so every docs page gets indexed as a "page" instead,
         // producing a search-index.json too large for Cloudflare Pages (25 MiB limit).

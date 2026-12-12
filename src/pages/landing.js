@@ -379,6 +379,7 @@ export default function Landing() {
 
               <div className={styles.certBadgesRow}>
                 {[
+                  { src: '/img/badges/ai-foundations-openai.png', label: 'AI Foundations — OpenAI Academy', url: 'https://oaiacademy.credential.net/c45d6cfd-7073-4c0d-8b20-b9fe6c0b7b0b' },
                   { src: '/img/badges/generative-ai-overview-for-project-managers.webp', label: 'Generative AI Overview — PMI', url: 'https://www.credly.com/badges/e771ecf8-64e4-4a3c-985b-d2821e8e3ea7/public_url' },
                   { src: '/img/badges/python-for-data-science.webp', label: 'Python for Data Science — IBM', url: 'https://www.credly.com/badges/47a39917-a8c1-41f7-b745-73b2fe8dcba9/public_url' },
                   { src: '/img/badges/data-science-foundations-level-1.webp', label: 'Data Science Foundations — IBM', url: 'https://www.credly.com/badges/e97fb38c-4adf-4e65-b992-ceea41718418/public_url' },
